@@ -6,7 +6,7 @@ Call your GPS and you should get an SMS with your location
 Just two SMS to config
 1. Set up your APN  
 `803+Password(Default 0000)+Black+APN+Black+APNuser+Black+APNPassword`  
-ex: `8030000 internet`
+ex: `8030000 internet tmn tmnnet`
 
 2. Set up your Server  
 `804+Password(Default 0000)+Black+IP+Black+Port`  
