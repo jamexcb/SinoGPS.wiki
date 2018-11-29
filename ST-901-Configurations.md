@@ -60,3 +60,10 @@ ex: 6690000
 ex: 8960000 E00  
 E - East, W - West, 00 Timezone  
 
+16. Set the IP and Port
+`805 Password + Blank + IP + Black + Port`  
+ex: 8040000 45.112.204.101 8090  
+Reply: `SET OK`
+
+
+
