@@ -10,6 +10,9 @@ Off course this values can be different for your country.
 
 # GPS Software  
 [Sinotracking](http://www.sinotracking.com/app/Login.html)  
+user: ID Number on the tracker  
+Pass: 123456  
+
 `IP: 45.112.204.101:8090  `
 
 Traccar
