@@ -9,7 +9,7 @@ Off course this values can be different for your country.
 [ST-901](https://github.com/jamexcb/SinoGPS/wiki/ST-901-Configurations)  
 
 # GPS Software  
-[Sinotracking](http://www.sinotracking.com/)
-45.112.204.101:8090  
+[Sinotracking](http://www.sinotracking.com/app/Login.html)  
+`IP: 45.112.204.101:8090  `
 
 Traccar
