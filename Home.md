@@ -1,4 +1,5 @@
 Welcome to the SinoGPS wiki!
+Is a collection if information about Sinotrack GPS and Traccar software.
 
 # SIM Cards  
 You need to get a SIM Card! I have some comparative here:  
@@ -6,7 +7,12 @@ You need to get a SIM Card! I have some comparative here:
 Off course this values can be different for your country. 
 
 # GPS Manual and configurations
-[ST-901](https://github.com/jamexcb/SinoGPS/wiki/ST-901-Configurations)  
+
+[Easy Setup](https://github.com/jamexcb/SinoGPS/wiki/Easy-Setup)
+[ST-901 Manual](https://github.com/jamexcb/SinoGPS/wiki/ST-901-Configurations)
+[Traccar](https://github.com/jamexcb/SinoGPS/wiki/Traccar-Setup)
+
+
 
 # GPS Software  
 [Sinotracking](http://www.sinotracking.com/app/Login.html)  
