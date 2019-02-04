@@ -9,7 +9,9 @@ Off course this values can be different for your country.
 # GPS Manual and configurations
 
 [Easy Setup](https://github.com/jamexcb/SinoGPS/wiki/Easy-Setup)
+
 [ST-901 Manual](https://github.com/jamexcb/SinoGPS/wiki/ST-901-Configurations)
+
 [Traccar](https://github.com/jamexcb/SinoGPS/wiki/Traccar-Setup)
 
 
